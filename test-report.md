@@ -1,7 +1,7 @@
 # Test Report
 
-> Run start date: 2024-04-02T13:27:25.434Z
-> Duration: 18333s
+> Run start date: 2024-04-02T13:50:10.518Z
+> Duration: 13373s
 
 ## Tests run stats
 
